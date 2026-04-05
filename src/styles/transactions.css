@@ -1,0 +1,62 @@
+.transactions-page {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.tx-filters {
+  display: flex; gap: 12px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap; align-items: center;
+}
+
+.search-wrap { position: relative; flex: 1; min-width: 180px; }
+.search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-3); font-size: 14px; }
+
+.search-input {
+  width: 100%; background: var(--bg);
+  border: 1px solid var(--border); color: var(--text-1);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px 9px 36px; font-size: 13px; outline: none;
+  transition: border-color var(--transition);
+}
+.search-input:focus { border-color: var(--accent); }
+.search-input::placeholder { color: var(--text-3); }
+
+.filter-select {
+  background: var(--bg); border: 1px solid var(--border);
+  color: var(--text-1); border-radius: var(--radius-sm);
+  padding: 9px 12px; font-size: 13px; outline: none;
+  cursor: pointer; appearance: none; min-width: 130px;
+}
+
+.tx-table-wrap { overflow-x: auto; }
+.tx-table { width: 100%; border-collapse: collapse; }
+
+.tx-table th {
+  padding: 12px 20px; text-align: left;
+  font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--text-3); border-bottom: 1px solid var(--border);
+  white-space: nowrap; cursor: pointer; user-select: none;
+  transition: color var(--transition);
+}
+.tx-table th:hover { color: var(--text-1); }
+.tx-table th.sorted { color: var(--accent); }
+
+.tx-table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px; color: var(--text-1); white-space: nowrap;
+}
+.tx-table tr:last-child td { border-bottom: none; }
+.tx-table tbody tr { transition: background var(--transition); }
+.tx-table tbody tr:hover { background: var(--bg-hover); }
+
+.tx-desc { font-weight: 500; color: var(--text-1); }
+.tx-cat  { font-size: 12px; color: var(--text-2); }
+.sort-arrow { margin-left: 5px; font-size: 10px; }
+.empty-state { padding: 60px; text-align: center; color: var(--text-3); font-size: 14px; }
+.tx-count { padding: 14px 24px; border-top: 1px solid var(--border); font-size: 12px; color: var(--text-3); }
